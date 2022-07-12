@@ -1,0 +1,45 @@
+
+# PlanAhead Generated physical constraints 
+
+NET "clk" LOC = A10;
+NET "txd" LOC = E12;
+
+NET "data[0]" LOC = A14;
+NET "data[1]" LOC = B14;
+NET "data[2]" LOC = C13;
+NET "data[3]" LOC = A13;
+NET "data[4]" LOC = B12;
+NET "data[5]" LOC = A12;
+NET "data[6]" LOC = C11;
+NET "data[7]" LOC = A11;
+NET "en" LOC = B10;
+NET "rs" LOC = A9;
+NET "rw" LOC = c9;
+#NET "buzzer1" LOC = P75;
+
+
+NET "cs2" LOC = P12;
+NET "din2" LOC = M10;
+NET "do2" LOC = N9;
+NET "sc2" LOC = T6;
+
+
+
+NET "cs" LOC = P5;
+NET "din" LOC = M7;
+NET "do" LOC = N8;
+NET "sc" LOC = P9;
+
+#NET "cs" LOC = P110;	
+#NET "din" LOC = P114;
+#NET "do" LOC = P113;
+#NET "sc" LOC = P111;
+
+
+
+#
+#NET "cs2" LOC = P41;
+#NET "din2" LOC = P42;
+#NET "do2" LOC = P43;
+#NET "sc2" LOC = P44;
+
